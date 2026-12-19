@@ -8,21 +8,25 @@
 </head>
 <body>
     <nav>
-        <button onclick="showPage('mentoring')">Mentor</button>
-        <button onclick="showPage('month')">Month</button>
-        <button onclick="showPage('agenda')">Agenda</button>
+        <a href="index.html" class="home"><b>Reginald</b></a>
+        <div class="nav-buttons">
+            <button class="button" onclick="showPage('mentoring', 'Reginald | Mentoring Dashboard')">Mentor Dashboard</button>
+            <button class="button" onclick="showPage('month', 'Reginald | Month')">Month</button>
+            <button class="button" onclick="showPage('agenda', 'Reginald | Agenda')">Agenda</button>
+        </div>
     </nav>
 
     <section id="mentoring" class="page active">
-        <h1>Mentoring tab</h1>
+        <form action="" class="search-bar">
+            <input type="text" placeholder="Search student">
+        </form>
     </section>
-    <section id="mentoring" class="page">
+    <section id="month" class="page">
         <h2>Month tab</h2>
     </section>
-    <section id="mentoring" class="page">
+    <section id="agenda" class="page">
         <h3>Agenda tab</h3>
     </section>
-
 
     <script src="JS/main.js"></script>
 </body>

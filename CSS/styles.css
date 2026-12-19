@@ -1,4 +1,54 @@
 body {
     background-color: darkgray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
 }
 
+.home {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.search-bar input{
+    background: lightgray;
+    border: 0;
+    outline: none;
+    font-size: medium;
+    border-radius: 5px;
+    width: 30%;
+    padding: 8px;
+    margin: 12px 8px;
+}
+
+nav {
+    background-color: #2f4a68;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 4px;
+    margin: 0px;
+
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.button {
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
