@@ -4,30 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/signin.css">
     <title>Reginald Calendar</title>
 </head>
 <body>
-    <nav>
-        <a href="index.html" class="home"><b>Reginald</b></a>
-        <div class="nav-buttons">
-            <button class="button" onclick="showPage('mentoring', 'Reginald | Mentoring Dashboard')">Mentor Dashboard</button>
-            <button class="button" onclick="showPage('month', 'Reginald | Month')">Month</button>
-            <button class="button" onclick="showPage('agenda', 'Reginald | Agenda')">Agenda</button>
-        </div>
-    </nav>
 
-    <section id="mentoring" class="page active">
-        <form action="" class="search-bar">
-            <input type="text" placeholder="Search student">
-        </form>
-    </section>
-    <section id="month" class="page">
-        <h2>Month tab</h2>
-    </section>
-    <section id="agenda" class="page">
-        <h3>Agenda tab</h3>
-    </section>
 
-    <script src="JS/main.js"></script>
+
+    <!--Applicatoin-->
+    <div id="app">
+        <nav>
+            <a href="index.html" class="home"><b>Reginald</b></a>
+            <div class="nav-buttons">
+                <button class="button" onclick="showPage('mentoring', 'Reginald | Mentoring Dashboard')">Mentor Dashboard</button>
+                <button class="button" onclick="showPage('month', 'Reginald | Month')">Month</button>
+                <button class="button" onclick="showPage('agenda', 'Reginald | Agenda')">Agenda</button>
+                <button id="logout-btn">Log out</button>
+            </div>
+        </nav>
+
+        <section id="mentoring" class="page active">
+            <form action="" class="search-bar">
+                <input type="text" placeholder="Search student">
+            </form>
+        </section>
+        <section id="month" class="page">
+        </section>
+        <section id="agenda" class="page">
+        </section>
+    </div>
+    <script src="JS/main.js" defer></script>
 </body>
 </html>
