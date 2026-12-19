@@ -139,8 +139,8 @@ nav {
 }
 
 .date.today {
-    background: #2f4a68;
-    color: #fff;
+    background: lightgray;
+    color: black;
     font-weight: bold;
 }
 
@@ -151,11 +151,13 @@ nav {
 
 .wrapper {
     display: flex;
-    height: 100vh;
+    flex: 1;
+    min-height: 0;
 }
 
 .main {
-    flex-grow: 1;
+    flex: 1;
+    min-width: 0;
     padding: 20px;
     overflow-y: auto;
 }
@@ -169,7 +171,7 @@ nav {
     color: #2f4a68;
     background-color: #fff;
     border: none;
-    border-radius: 5px 0 0 5px;
+    border-radius: 0 5px 5px 0;
     outline: none;
     cursor: pointer;
 }
