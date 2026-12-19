@@ -1,8 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
 body {
     background-color: #e3e3e3 ;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     margin: 0;
 }
+
+#app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
 
 .home {
     color: white;
@@ -17,7 +33,9 @@ body {
 }
 
 .page.active {
-    display: block;
+    display: flex;
+    flex: 1;
+    min-height: 0;
 }
 
 .search-bar input{
@@ -62,14 +80,11 @@ nav {
 
 
 .calendar {
-    align-items: center;
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
     display: flex;
     flex-direction: column;
+    width: 100%;
+    height: 100%;
     padding: 10px;
-    border-radius: 10px;
 }
 
 .header, .days {
@@ -96,10 +111,40 @@ nav {
 }
 .days {
     display: grid;
-    grid-template-columns: repeat(7,1fr)
+    grid-template-columns: repeat(7,1fr);
+    gap: 4px;
 }
 
 .day {
     text-align: center;
-    padding: 20px;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+.dates {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    grid-auto-flow: 1fr;
+    flex: 1;
+    width: 100%;
+    gap: 4px;
+}
+
+.date {
+    padding: 8px;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+    text-align: right;
+}
+
+.date.today {
+    background: #2f4a68;
+    color: #fff;
+    font-weight: bold;
+}
+
+.monthYear {
+    font-size: 1.4rem;
+    font-weight: bold;
 }
