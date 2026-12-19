@@ -33,41 +33,43 @@
                 <!--side panel-->
                 <div class="wrapper">
                     <div class="side-panel">
-                        This is the side panel
-                    </div>
-                    <button class="side-panel-toggle" type="button">
-                        <span class="material-icons sp-icon-open">keyboard_double_arrow_right</span>
-                        <span class="material-icons sp-icon-close">keyboard_double_arrow_left</span>
-                    </button>
+                        <form action="" class="search-bar">
+                            <input type="text" placeholder="Search student">
+                        </form>
+                        </div>
+                        <button class="side-panel-toggle" type="button">
+                            <span class="material-icons sp-icon-open">keyboard_double_arrow_right</span>
+                            <span class="material-icons sp-icon-close">keyboard_double_arrow_left</span>
+                        </button>
 
-                    <div class="main">
-                        <div class="calendar">
-                            <div class="header">
-                                <button id="prevBtn">
-                                    <i class="fa-solid fa-chevron-left"></i>
-                                </button>
-                                <div class="monthYear" id="monthYear"></div>
-                                <button id="nextBtn">
-                                    <i class="fa-solid fa-chevron-right"></i>
-                                </button>
+                        <div class="main">
+                            <div class="calendar">
+                                <div class="header">
+                                    <button id="prevBtn">
+                                        <i class="fa-solid fa-chevron-left"></i>
+                                    </button>
+                                    <div class="monthYear" id="monthYear"></div>
+                                    <button id="nextBtn">
+                                        <i class="fa-solid fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                                <div class="days">
+                                    <div class="day">Sun</div>
+                                    <div class="day">Mon</div>
+                                    <div class="day">Tue</div>
+                                    <div class="day">Wed</div>
+                                    <div class="day">Thur</div>
+                                    <div class="day">Fri</div>
+                                    <div class="day">Sat</div>
+                                </div>
+                                <div class="dates" id="dates"></div>
                             </div>
-                            <div class="days">
-                                <div class="day">Sun</div>
-                                <div class="day">Mon</div>
-                                <div class="day">Tue</div>
-                                <div class="day">Wed</div>
-                                <div class="day">Thur</div>
-                                <div class="day">Fri</div>
-                                <div class="day">Sat</div>
-                            </div>
-                            <div class="dates" id="dates"></div>
                         </div>
                     </div>
-                </div>
+                </section>
+            <section id="agenda" class="page">
             </section>
-        <section id="agenda" class="page">
-        </section>
-    </div>
-    <script src="JS/main.js" defer></script>
-</body>
+        </div>
+        <script src="JS/main.js" defer></script>
+    </body>
 </html>
