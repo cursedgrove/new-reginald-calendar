@@ -71,6 +71,67 @@ nav {
     cursor: pointer;
 }
 
+.side-panel label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #2f4a68;
+    margin: 12px 0 4px;
+}
+
+.side-panel select {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.camein-button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #fff;
+    background: #2f4a68;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.checkin-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;   /* same height for both */
+}
+
+.checkin-row select {
+    flex: 1;                /* dropdown takes the leftover space */
+    min-width: 0;
+}
+
+.checkin-row .camein-button {
+    flex-shrink: 0;         /* button keeps its size */
+    width: auto;
+    margin-top: 0;
+    white-space: nowrap;    /* "Came in" stays on one line */
+}
+
+
+.camein-button:hover {
+    background: #3d5f85;
+}
+
+.camein-button {
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
 .logout-button {
     border: none;
     border-radius: 5px;
