@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">    <title>Reginald Calendar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <title>Reginald Calendar</title>
 </head>
 <body>
 
@@ -48,6 +50,17 @@
                     <div class="day">Sat</div>                    
                 </div>
                 <div class="dates" id="dates"></div>
+            </div>
+            <!--side panel-->
+            <div class="wrapper side-panel-open">
+                <div class="main"></div>
+                <button class="side-panel-toggle" type="button">
+                    <span class="material-icons sp-icon-open">keyboard_double_arrow_left</span>
+                    <span class="material-icons sp-icon-close">keyboard_double_arrow_right</span>
+                </button>
+                <div class="side-panel">
+                    This is the side panel
+                </div>
             </div>
         </section>
         <section id="agenda" class="page">
