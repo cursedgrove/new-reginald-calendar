@@ -194,6 +194,20 @@ nav {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.35);
 }
 
+.side-panel .search-bar input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: #fff;
+    outline: none;
+}
+
+.side-panel .search-bar input:focus {
+    border-color: #2f4a68;
+    box-shadow: 0 0 0 2px rgba(47, 74, 104, 0.2);
+}
+
 .side-panel-open .side-panel {
     display: initial;
 }
