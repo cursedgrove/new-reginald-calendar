@@ -40,8 +40,3 @@ loginForm.addEventListener('submit', (e) => {
         loginError.textContent = 'Wrong username or password';
     }
 });
-
-document.getElementById('logout-btn').addEventListener('click', () => {
-    sessionStorage.removeItem('loggedIn');
-    location.reload();
-});

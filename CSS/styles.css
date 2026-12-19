@@ -52,3 +52,15 @@ nav {
     padding: 10px;
     cursor: pointer;
 }
+
+.logout-button {
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+.calendar {
+    width: auto;
+}

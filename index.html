@@ -4,22 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/styles.css">
-    <link rel="stylesheet" href="CSS/signin.css">
-    <title>Reginald Calendar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">    <title>Reginald Calendar</title>
 </head>
 <body>
 
-
+    <!--signin-->
 
     <!--Applicatoin-->
     <div id="app">
         <nav>
             <a href="index.html" class="home"><b>Reginald</b></a>
             <div class="nav-buttons">
-                <button class="button" onclick="showPage('mentoring', 'Reginald | Mentoring Dashboard')">Mentor Dashboard</button>
+                <button class="button" onclick="showPage('mentoring', 'Reginald | Mentoring Dashboard')"><b>Mentor Dashboard</b></button>
                 <button class="button" onclick="showPage('month', 'Reginald | Month')">Month</button>
                 <button class="button" onclick="showPage('agenda', 'Reginald | Agenda')">Agenda</button>
-                <button id="logout-btn">Log out</button>
+                <button class="logout-button" id="logout-btn">Log out</button>
             </div>
         </nav>
 
@@ -29,6 +28,27 @@
             </form>
         </section>
         <section id="month" class="page">
+            <div class="calendar">
+                <div class="header">
+                    <button id="prevBtn">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="monthYear" id="monthYear"></div>
+                    <button id="nextBtn">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="days">
+                    <div class="day">Sun</div>
+                    <div class="day">Mon</div>
+                    <div class="day">Tue</div>
+                    <div class="day">Wed</div>
+                    <div class="day">Thur</div>
+                    <div class="day">Fri</div>
+                    <div class="day">Sat</div>                    
+                </div>
+                <div class="dates" id="dates"></div>
+            </div>
         </section>
         <section id="agenda" class="page">
         </section>
