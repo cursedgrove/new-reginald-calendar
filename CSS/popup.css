@@ -1,0 +1,16 @@
+#mentoring {
+    align-items: flex-start;
+}
+
+
+#mentoring > button {
+    border: none;
+    border-radius: 5px;
+    margin-top: 12px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#result {
+    margin: 20px 12px;
+}

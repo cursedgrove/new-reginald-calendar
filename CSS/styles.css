@@ -38,6 +38,12 @@ body {
     min-height: 0;
 }
 
+#mentoring .search-bar input {
+    width: 300px;
+    max-width: calc(100% - 16px);
+    box-sizing: border-box;
+}
+
 .search-bar input{
     background: lightgray;
     border: 0;

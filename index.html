@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/popup.css">
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
@@ -28,6 +29,21 @@
             <form action="" class="search-bar">
                 <input type="text" placeholder="Search student">
             </form>
+
+            <button id="open">Add student</button>
+            <p id="result" role="status"></p>
+
+            <dialog id="popup" aria-labelledby="popup-title">
+                <form method="dialog">
+                    <h2 id="popup-title">Add student</h2>
+
+                    <label for="student-name">Student name</label>
+                    <input type="text" id="student-name" required>
+
+                    <button value="add" style="cursor: pointer;">Add</button>
+                    <button value="cancel" style="cursor: pointer;" formnovalidate>Cancel</button>
+                </form>
+            </dialog>
         </section>
             <section id="month" class="page">
                 <!--side panel-->
@@ -84,5 +100,6 @@
             </section>
         </div>
         <script src="JS/main.js" defer></script>
+        <script src="JS/popup.js"></script>
     </body>
 </html>
