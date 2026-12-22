@@ -6,7 +6,8 @@ const loginError = document.getElementById("login-error");
 function showApp() {
     loginPage.hidden = true;
     app.hidden = false;
-    loadBulletins(); // the board uses the same sign-in
+    loadBulletins();
+    loadStudents(); // new
 }
 
 // Already signed in? Skip the login screen

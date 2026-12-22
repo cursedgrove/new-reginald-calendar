@@ -1,0 +1,39 @@
+/* Lets the list sit below the search box and button */
+#mentoring.active {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    overflow-y: auto;
+}
+
+#student-area {
+    flex: 1 0 100%;
+    padding: 0 8px 12px;
+}
+
+#student-message {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+#student-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+}
+
+.student-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #666;
+}
+
+.student-card b {
+    font-size: 15px;
+    color: #222;
+}

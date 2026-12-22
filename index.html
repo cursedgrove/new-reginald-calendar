@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/board.css">
     <link rel="stylesheet" href="CSS/login.css">
+    <link rel="stylesheet" href="CSS/students.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <title>Reginald Calendar</title>
@@ -44,6 +45,10 @@
 
             <button id="open">Add student</button>
             <p id="result" role="status"></p>
+            <div id="student-area">
+                <p id="student-message"></p>
+                <div id="student-list"></div>
+            </div>
 
             <dialog id="popup" aria-labelledby="popup-title">
                 <form method="dialog">
@@ -116,6 +121,14 @@
                                 <div class="dates" id="dates"></div>
                             </div>
                         </div>
+                    <dialog id="day-popup" aria-labelledby="day-popup-number">
+                        <div class="day-box">
+                            <button id="day-close" type="button" aria-label="Close">×</button>
+                            <p id="day-popup-name"></p>
+                            <h2 id="day-popup-number"></h2>
+                            <div id="day-popup-list"></div>
+                        </div>
+                    </dialog>
                     </div>
                 </section>
             <section id="agenda" class="page">
@@ -124,6 +137,7 @@
         <script src="JS/main.js" defer></script>
         <script src="JS/popup.js"></script>
         <script src="JS/board.js" defer></script>
+        <script src="JS/students.js" defer></script>
         <script src="JS/login.js" defer></script>
     </body>
 </html>
