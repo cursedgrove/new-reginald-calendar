@@ -1,0 +1,34 @@
+#login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 280px;
+    padding: 24px;
+    background: white;
+    border-radius: 10px;
+}
+
+#login-form h2,
+#login-error { margin: 0; }
+
+#login-form input,
+#login-form button {
+    padding: 9px 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+#login-form button {
+    background: #2c4263;
+    color: white;
+    cursor: pointer;
+}
+
+#login-error { color: darkred; font-size: 13px; }

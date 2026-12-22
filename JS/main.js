@@ -27,6 +27,7 @@ const prevBtn = document.getElementById('prevBtn');
 const nextBtn = document.getElementById('nextBtn');
 
 let current = new Date();
+current.setDate(1); // start on the 1st so the arrows never skip a month
 
 function renderCalendar() {
     const year = current.getFullYear();
@@ -69,6 +70,12 @@ nextBtn.addEventListener('click', () => {
 
 renderCalendar();
 
+// ===== Side panel =====
 document.querySelector(".side-panel-toggle").addEventListener("click", () => {
-    document.querySelector(".wrapper").classList.toggle("side-panel-open")
+    document.querySelector(".wrapper").classList.toggle("side-panel-open");
+});
+
+// ===== Search bars: don't reload the page on Enter =====
+document.querySelectorAll(".search-bar").forEach(form => {
+    form.addEventListener("submit", (e) => e.preventDefault());
 });
