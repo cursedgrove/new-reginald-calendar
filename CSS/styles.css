@@ -338,3 +338,30 @@ nav {
     font-weight: bold;
     cursor: pointer;
 }
+
+#student-list:not(.searching) > * {
+    display: none;
+}
+
+#student-list > .no-match {
+    display: none;
+}
+
+.checkin-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.checkin-buttons button {
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+.checkin-status {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.checkin-status.came-in { color: green; }
+.checkin-status.no-show { color: firebrick; }
