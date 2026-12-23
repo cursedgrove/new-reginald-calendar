@@ -37,3 +37,9 @@
     font-size: 15px;
     color: #222;
 }
+
+.student-id {
+    font-family: monospace;
+    font-size: small;
+    color: gray;
+}

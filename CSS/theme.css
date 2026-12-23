@@ -1,0 +1,246 @@
+/* ---------- Theme colors (Classic until theme.js sets others) ---------- */
+:root {
+    --nav: #2f4a68;
+    --nav-text: #ffffff;
+    --bg: #e3e3e3;
+    --surface: #ffffff;
+    --surface-2: #e8e8e8;
+    --border: #c6c6c6;
+    --text: #1f1f1f;
+    --muted: #555555;
+    --accent: #2f4a68;
+    --on-accent: #ffffff;
+    --today: #fff6cc;
+
+    /* worked out from the colors above */
+    --accent-hover: color-mix(in srgb, var(--accent) 85%, white);
+    --chip: color-mix(in srgb, var(--accent) 16%, var(--surface));
+}
+
+/* ---------- Seasonal decorations ---------- */
+#decor {
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    pointer-events: none;   /* clicks go straight through */
+}
+
+/* ---------- Theme window ---------- */
+#theme-dialog {
+    width: min(400px, calc(100vw - 24px));
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    font-family: Arial, sans-serif;
+}
+
+#theme-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.tp-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 16px 8px;
+}
+
+.tp-head h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.tp-close {
+    background: none;
+    border: 0;
+    font-size: 18px;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.tp-body {
+    padding: 8px 16px 14px;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.tp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.tp-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.tp-item:hover {
+    background: var(--surface-2);
+}
+
+.tp-item.on {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.tp-item small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* the little preview picture on each card */
+.tp-sw {
+    position: relative;
+    flex: 0 0 34px;
+    height: 24px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--b);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.tp-sw::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 8px;
+    background: var(--n);
+}
+
+.tp-sw::after {
+    content: "";
+    position: absolute;
+    right: 4px;
+    bottom: 3px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--a);
+}
+
+.tp-sw.tp-mix {
+    background: conic-gradient(#c0392b 0 25%, #ff8a1f 0 50%, #d64f7a 0 75%, #0f86b3 0);
+}
+
+.tp-sw.tp-mix::before,
+.tp-sw.tp-mix::after {
+    display: none;
+}
+
+.tp-label {
+    margin: 16px 0 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Animated / Still / Off */
+.tp-seg {
+    display: inline-flex;
+}
+
+.tp-seg button {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.tp-seg button + button {
+    border-left: 0;
+}
+
+.tp-seg button:first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.tp-seg button:last-child {
+    border-radius: 0 4px 4px 0;
+}
+
+.tp-seg button.on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+/* Main color dots */
+.tp-acc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tp-dot {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 2px solid var(--surface);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--border);
+    cursor: pointer;
+}
+
+.tp-dot.on {
+    box-shadow: 0 0 0 2px var(--text);
+}
+
+.tp-dot.tp-theme {
+    width: auto;
+    padding: 0 10px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    color: var(--text);
+    font: inherit;
+    font-size: 11px;
+}
+
+.tp-dot.tp-own {
+    position: relative;
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 14px;
+}
+
+.tp-own input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.tp-foot {
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px 16px;
+    border-top: 1px solid var(--border);
+}
+
+.tp-done {
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
