@@ -12,12 +12,25 @@ async function askScript(body) {
 }
 
 // Sign in and keep the key the script gives back
-async function signIn(name, password) {
+function savedLogin(key) {
+    return sessionStorage.getItem(key) || localStorage.getItem(key);
+}
+
+function clearLogin() {
+    for (const place of [sessionStorage, localStorage]) {
+        place.removeItem("name");
+        place.removeItem("token");
+    }
+}
+
+async function signIn(name, password, remember) {
     const result = await askScript({
         action: "login", name: name, passcode: password, device: "Reginald rewrite"
     });
-    localStorage.setItem("name", result.name);
-    localStorage.setItem("token", result.token);
+    clearLogin();
+    const place = remember ? localStorage : sessionStorage;
+    place.setItem("name", result.name);
+    place.setItem("token", result.token);
 }
 
 // Is this post for the current month?

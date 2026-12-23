@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.png">
     <link rel="stylesheet" href="CSS/popup.css">
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/board.css">
@@ -17,13 +18,31 @@
     <!--signin-->
     <div id="login-page">
         <form id="login-form">
-            <h2>Reginald</h2>
-            <label for="username">Name</label>
-            <input id="username" autocomplete="username" required>
-            <label for="password">Password</label>
-            <input id="password" type="password" autocomplete="current-password" required>
-            <button>Sign in</button>
-            <p id="login-error"></p>
+            <div class="login-brand">
+                <img src="logo.png" alt="" class="login-logo">
+                <b>Reginald</b>
+            </div>
+
+            <h2>Mentor sign in</h2>
+            <p class="login-help">Use your first name and password. If this is your first time use the passcode your admin has given you then you can create a password.</p>
+
+            <label for="username">Your name</label>
+            <input id="username" class="login-input" autocomplete="username" required>
+
+            <label for="password">Password or passcode</label>
+            <div class="password-row">
+                <input id="password" class="login-input" type="password" autocomplete="current-password" required>
+                <button id="show-password" class="link-button" type="button">Show</button>
+            </div>
+
+            <label class="remember">
+                <input id="remember" type="checkbox" checked>
+                Keep me signed in on this computer
+            </label>
+
+            <p id="login-error" role="alert"></p>
+            <button class="login-submit">Sign in</button>
+            <p class="login-forgot">Forgot your password? Your admin can give you a new passcode.</p>
         </form>
     </div>
     <!--Applicatoin-->
